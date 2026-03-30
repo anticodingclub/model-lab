@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    
+    </head>
+    <body>
+        num 1<input type="text" id="num1">
+        num 2<input type="text" id="num2">
+        <input type="button" value="add" onclick="sum()">
+        <input type="button" value="subtract" onclick="sub()">
+        <input type="button" value="multiply" onclick="prod()">
+        <input type="button" value="divide" onclick="quo()">
+        <p id="res">  </p>
+        <script>
+            function sum()
+            {
+                var a=document.getElementById("num1").value;
+                var b=document.getElementById("num2").value; 
+                document.getElementById("res").innerHTML=parseInt(a)+parseInt(b);
+            }
+            function sub()
+            {
+                var a=document.getElementById("num1").value;
+                var b=document.getElementById("num2").value; 
+                document.getElementById("res").innerHTML=parseInt(a)-parseInt(b);
+            }
+            function prod()
+            {
+                var a=document.getElementById("num1").value;
+                var b=document.getElementById("num2").value; 
+                document.getElementById("res").innerHTML=parseInt(a)*parseInt(b);
+            }
+            function quo()
+            {
+                var a=document.getElementById("num1").value;
+                var b=document.getElementById("num2").value; 
+                document.getElementById("res").innerHTML=parseInt(a)/parseInt(b);
+            }
+            
+        //  var a= document.getElementById("num1").value; 
+        
+            
+        </script>
+        
+
+    </body>
+</html>
